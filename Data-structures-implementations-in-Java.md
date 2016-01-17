@@ -5,7 +5,7 @@ This is part of a project of implementing clean code of data structures of java.
 +Heap
 +Fibonnaci Heap
 +Bloom filter
--AVL Tree
--Red black tree
--Trie
--others...
++AVL Tree
++Red black tree
++Trie
++others...
